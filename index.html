@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Modelo 3D</title>
+
+  <script type="module"
+    src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #f0f0f0;
+    }
+    model-viewer {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1 style="position:fixed;top:10px;left:10px;background:white;z-index:9999">
+  HTML cargado
+</h1>
+
+<model-viewer
+  src="https://dl.dropboxusercontent.com/scl/fi/tag12virvckpdkep2z187/NUEVA_VERSION_STAND.glb"
+  camera-controls
+  auto-rotate
+  shadow-intensity="1"
+  exposure="1"
+  environment-image="neutral">
+</model-viewer>
+
+</body>
+</html>
